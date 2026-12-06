@@ -7,21 +7,21 @@
 %undefine	with_qtwebengine
 %endif
 
-%define		kdeplasmaver	6.8.3
+%define		kdeplasmaver	6.8.4
 %define		kfver		6.18.0
 %define		qtver		6.9.0
 %define		kpname		kdeplasma-addons
 
 Summary:	All kind of addons to improve your Plasma experience
 Name:		kp6-%{kpname}
-Version:	6.8.3
+Version:	6.8.4
 Release:	1
 License:	LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/plasma/%{kdeplasmaver}/%{kpname}-%{version}.tar.xz
-# Source0-md5:	4084d0408abe000c764684b898409c4b
+# Source0-md5:	ea322e9e258f02e236cf99a575137d31
 Source1:	%{kpname}-vendor-crates-%{version}.tar.xz
-# Source1-md5:	2d6f1f5fb72b72f719c6f8616b240c2f
+# Source1-md5:	7a543afd35b4f37cae662ff886e2d5b7
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6DBus-devel >= %{qtver}
